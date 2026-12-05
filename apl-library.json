@@ -1,0 +1,20 @@
+{
+  "name": "kaldifst",
+  "package": "kaldifst",
+  "version": "1.0.0",
+  "title": "مكتبة kaldifst — مكتبة kaldifst للغة APL للغة APL",
+  "description": "مكتبة kaldifst للغة APL. كلمات عربية للغة APL تلف حزمة kaldifst.",
+  "entry": "kaldifst_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kaldifst"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kaldifst"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kaldifst"
+}
