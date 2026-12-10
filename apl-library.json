@@ -3,7 +3,7 @@
  "package": "kaldifst",
  "version": "1.0.0",
  "title": "مكتبة kaldifst للغة APL",
- "description": "مكتبة kaldifst للغة APL. كلمات عربية للغة APL تلف حزمة kaldifst.",
+ "description": "قراءة آلات الحالات المحدودة من Kaldi بأسماء عربية: الوصول التسلسلي والعشوائي.",
  "entry": "kaldifst_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
